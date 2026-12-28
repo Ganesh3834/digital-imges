@@ -1,0 +1,8 @@
+# Python 3.12 (64-bit). No GPU needed.
+numpy>=1.26,<3
+# headless build avoids Qt plugin clashes with PySide6; <5 keeps the Haar face detector
+opencv-python-headless>=4.10,<5
+Pillow>=10
+PySide6>=6.7
+# ships its own FFmpeg binary (H.264 + GIF), nothing else to install
+imageio-ffmpeg>=0.5
